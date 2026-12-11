@@ -92,9 +92,9 @@ const projectList = [
     {
     id: "GeoSolar",
     year: 2026,
-    technologies: ["HTML", "CSS", "React"],
+    technologies: ["HTML", "CSS", "Java", "React", "Tailwind", "Spring Boot", "SpringData", "MongoDB"],
     github: null,
-    images: projectImages("GeoSolar", ["01.webp"]),
+    images: projectImages("GeoSolar", ["01.webp", "02.webp", "03.webp", "04.webp", "05.webp", "06.webp", "07.webp", "08.webp", ]),
     pt: {
         type: "Projeto acadêmico",
         name: "GeoSolar",
