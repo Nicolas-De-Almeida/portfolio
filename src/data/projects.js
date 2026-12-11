@@ -71,9 +71,9 @@ const projectList = [
     {
     id: "PUC Hospital",
     year: 2026,
-    technologies: ["Java", "HTML", "CSS", "JavaScript", "Tailwind", "React", "Spring Boot"],
+    technologies: ["Java", "HTML", "CSS", "JavaScript", "Tailwind", "React", "Spring Boot", "MySQL"],
     github: "https://github.com/Nicolas-De-Almeida/sistema-hospitalar.git",
-    images: projectImages("PUCHospital", ["01.webp", "02.webp", "03.webp", "04.webp", "05.webp", "06.webp",]),
+    images: projectImages("PUCHospital", ["01.webp", "02.webp", "03.webp", "04.webp", "05.webp", "06.webp","07.webp", "08.webp", "09.webp", "10.webp", ]),
     pt: {
         type: "Projeto acadêmico",
         name: "PUC Hospital",
@@ -108,6 +108,8 @@ const projectList = [
         tagline: "Clean Energy, Smart Connections.",
     },
     },
+
+
 
 
     /*
