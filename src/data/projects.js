@@ -109,7 +109,25 @@ const projectList = [
     },
     },
 
-
+    {
+    id: "Indicadores De Mercado",
+    year: 2026,
+    technologies: ["Python", "Pandas", "SQLite", "StreamLit", "Plotly", "Pytest"],
+    github: "https://github.com/Nicolas-De-Almeida/indicadores-de-mercado.git",
+    images: projectImages("IndicadoresMercado", ["01.webp", "02.webp", "03.webp"]),
+    pt: {
+        type: "Projeto Pessoal",
+        name: "Indicadores De Mercado",
+        description: "Um pipeline ETL desenvolvido para coletar, processar e armazenar indicadores do mercado financeiro, como CDI, IPCA, dólar e Ibovespa. Os dados são organizados em um banco SQLite e apresentados em um dashboard interativo, permitindo acompanhar a evolução dos indicadores e comparar seu comportamento ao longo do tempo.",
+        tagline: "Acompanhe. Compare. Analise.",
+    },
+    en: {
+        type: "Personal Project",
+        name: "Market Indicators Dashboard",
+        description: "An ETL pipeline developed to collect, process, and store financial market indicators such as CDI, IPCA, the US dollar, and the Ibovespa index. The data is organized in an SQLite database and presented through an interactive dashboard, allowing users to track indicator trends and compare their performance over time.",
+        tagline: "Track. Compare. Analyze.",
+    },
+    },
 
 
     /*
